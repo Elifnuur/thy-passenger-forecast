@@ -2,7 +2,7 @@
 
 Holt, Winters and SARIMA forecasts of the number of passengers Turkish Airlines carries each month, written step by step in Python.
 
-I first built these models in Excel for my Forecasting Methods course (IENG 481, Pamukkale University, Fall 2026). This version rewrites them in Python and adds a hold-out test on 2019.
+A project by Elifnur Kaya. I first built these models in Excel. This version rewrites them in Python and adds a hold-out test on 2019.
 
 ## Results
 
@@ -43,4 +43,4 @@ This prints the tables and recreates everything in `results/`.
 
 `data/thy_monthly_passengers.csv` has total passengers (domestic and international) per month from January 2013 to April 2020. The numbers were collected from the monthly traffic reports on the [Turkish Airlines Investor Relations](https://investor.turkishairlines.com/tr/mali-ve-operasyonel-veriler/trafik) site. The airline revises figures later, so each year is taken from the following year's report. The four 2020 months come from the 2020 report.
 
-This is a student project and is not affiliated with Turkish Airlines.
+This is a personal project and is not affiliated with Turkish Airlines.
